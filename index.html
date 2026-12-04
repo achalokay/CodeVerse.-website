@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeVerse.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">CodeVerse.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <!-- Home Section -->
+    <header id="home" class="hero">
+        <h1>Where Creativity Meets Code</h1>
+        <p>Learn programming, explore technology and build amazing projects.</p>
+        <a href="#about" class="btn">Learn More</a>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <h2>About CodeVerse.</h2>
+        <p>CodeVerse. is a student-led coding community where learners explore programming, share ideas and improve their technical skills.</p>
+        <p>Our goal is to encourage creativity, teamwork and practical learning.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container alt-bg">
+        <h2>Our Activities</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Coding Workshops</h3>
+                <p>Learn programming through simple and practical sessions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Hackathons</h3>
+                <p>Take part in coding challenges and solve problems.</p>
+            </div>
+            <div class="service-card">
+                <h3>Project Building</h3>
+                <p>Work together and turn creative ideas into projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <p>Email: hello@codeverse.example</p>
+        <p>Location: Mumbai, India | Student Tech Community</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 CodeVerse. Built for learning and innovation.</p>
+    </footer>
+
+    <script>
+    const button = document.getElementById("theme-toggle");
+
+    button.onclick = function() {
+        document.body.classList.toggle("dark-mode");
+
+        button.textContent = document.body.classList.contains("dark-mode")
+            ? "☀️"
+            : "🌙";
+    };
+</script>
+
+</body>
+</html>
